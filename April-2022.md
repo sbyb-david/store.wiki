@@ -1,0 +1,1 @@
+This is a good guide but I plan to convert it to a Laravel site.  https://www.udemy.com/course/online-store-e-commerce-website-in-php-mysql-from-scratch/
