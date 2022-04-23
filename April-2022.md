@@ -1,1 +1,3 @@
 This is a good guide but I plan to convert it to a Laravel site.  https://www.udemy.com/course/online-store-e-commerce-website-in-php-mysql-from-scratch/
+
+Since I work for a book seller I should probably make this store a book store.  This course does just that but it uses Java Spring.  That's OK.  I'm mostly concerned with the database design and the front end design. I can translate it to Laravel.  https://www.udemy.com/course/complete-e-commerce-course-javaspringhibernate-and-mysql/
